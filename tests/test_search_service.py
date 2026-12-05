@@ -6,6 +6,7 @@ sys.path.append(str(Path(__file__).resolve().parent.parent))
 
 from app.services.search_service import retrieve_relevant_chunks
 
+
 if __name__ == "__main__":
     test_queries = [
         "What is delegation in Canvas apps?",
