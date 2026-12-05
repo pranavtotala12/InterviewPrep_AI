@@ -3,4 +3,5 @@ uvicorn[standard]
 python-dotenv
 pymupdf
 google-genai
-chromadb
+psycopg2-binary
+pgvector
